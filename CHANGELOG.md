@@ -1,6 +1,11 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+### Added
+- PLGMAG2V2-919: Add Mage-OS to the CI matrix, thanks to @michielgerritsen
+- PLGMAG2V2-918: Update docker images in CI - Testing, thanks to @michielgerritsen
+
 ## [4.4.0] - 2026-09-01
 ### Changed
 - PLGMAG2V2-912: Bumped version of `multisafepay/magento2-core` to `^3.21` to fix the show/hide payment method icons configuration in the checkout
