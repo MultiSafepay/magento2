@@ -2,9 +2,14 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
-### Added
+
+## [4.4.1] - 2026-11-10
+### Changed
 - PLGMAG2V2-919: Add Mage-OS to the CI matrix, thanks to @michielgerritsen
 - PLGMAG2V2-918: Update docker images in CI - Testing, thanks to @michielgerritsen
+
+### Security
+- PLGMAG2V2-920: Improve webhook notification validation by rejecting notifications for store views without a configured API key and verifying the order belongs to the notified store
 
 ## [4.4.0] - 2026-09-01
 ### Changed
