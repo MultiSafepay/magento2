@@ -3,6 +3,20 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [4.4.2] - 2026-11-30
+
+### Fixed
+- PLGMAG2V2-927: Fix credit memo adjustment sign when building refund adjustment item.
+- PLGMAG2V2-928: Fix Response::extractVersion/extractMessage fail on HTTP/1.1, breaking payments with nyholm/psr7 >= 1.8.3, thanks to @hostep
+
+### Changed
+- PLGMAG2V2-922: Bumped minimum required version of `multisafepay/magento2-adminhtml` to `^1.40` in the module 'magento2-internal-frontend' composer.json
+- DAVAMS-1065: Upgrade Billink payment icon
+
+### Security
+- PLGMAG2V2-924: Secure token only depends on the first 16 characters of the order increment ID, thanks to @lbajsarowicz
+- PLGMAG2V2-926: Add missing ADMIN_RESOURCE ACL check to MultiSafepay log download and API key validation controllers, thanks to @lbajsarowicz
+
 ## [4.4.1] - 2026-11-10
 ### Changed
 - PLGMAG2V2-919: Add Mage-OS to the CI matrix, thanks to @michielgerritsen
